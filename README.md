@@ -18,6 +18,33 @@ FPGA 图像处理-- 车牌定位，包括二值化，腐蚀，膨胀，sobel边�
 
 云A·526EG：11 0 x 29 26 30 4 6。
 
+仿真打印:
+
+# GUI char_index = x x x x x x x x
+# GUI char_index = x x x x x x x x
+# time=12818080000  char_index = 12 8 x 8 8 8 8 8
+# char_index = 12, 8, x, 8, 8, 8, 8, 8
+# GUI char_index = 12 8 x 8 8 8 8 8
+# GUI char_index = 12 8 x 8 8 8 8 8
+# time=25446480000  char_index = 12 8 x 8 8 8 8 8
+# char_index = 12, 8, x, 8, 8, 8, 8, 8
+# GUI char_index = 12 8 x 8 8 8 8 8
+# GUI char_index = 12 8 x 8 8 8 8 8
+# time=38074880000  char_index = 11 0 x 29 26 30 4 6
+# char_index = 11, 0, x, 29, 26, 30, 4, 6
+# GUI char_index = 11 0 x 29 26 30 4 6
+# GUI char_index = 11 0 x 29 26 30 4 6
+# Saved out_pic_gui.bmp at time 50487420000
+# time=50703280000  char_index = 11 0 x 29 26 30 4 6
+# char_index = 11, 0, x, 29, 26, 30, 4, 6
+# ========== char_index_result.txt ==========
+# time=12818080000  char_index = 12 8 x 8 8 8 8 8
+# time=25446480000  char_index = 12 8 x 8 8 8 8 8
+# time=38074880000  char_index = 11 0 x 29 26 30 4 6
+# time=50703280000  char_index = 11 0 x 29 26 30 4 6
+# 
+# ===========================================
+
 
 ## template   ##
 
