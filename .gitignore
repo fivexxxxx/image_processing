@@ -1,0 +1,10 @@
+cd /d E:\githubPrj\fpga_image_processing
+(
+echo **/sim/work/
+echo **/sim/vsim.wlf
+echo **/sim/wlft*
+echo **/sim/transcript
+echo **/sim/modelsim.ini
+echo **/sim/char_index_result.txt
+echo **/sim/out_pic_*.bmp
+) > .gitignore

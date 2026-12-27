@@ -1,0 +1,265 @@
+# //  ModelSim SE-64 2020.4 Oct 13 2020
+# //
+# //  Copyright 1991-2020 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do compile.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# Model Technology ModelSim SE-64 vmap 2020.4 Lib Mapping Utility 2020.10 Oct 13 2020
+# vmap work work 
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 18:05:38 on Dec 27,2026
+# vlog -reportprogress 300 -work work glbl.v 
+# -- Compiling module glbl
+# 
+# Top level modules:
+# 	glbl
+# End time: 18:05:38 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ../src/binarization.v ../src/binarization_char.v ../src/CMOS_Capture_RGB565.v ../src/lcd_display.v ../src/Line_Shift_RAM_1Bit.v ../src/Line_Shift_RAM_8Bit.v ../src/Median_Filter_3X3.v ../src/plate_boarder_adjust.v ../src/ram.v ../src/Sort3.v ../src/SQRT.v ../src/video_driver.v ../src/Video_Image_Processor.v ../src/Video_Image_Simulate_CMOS.v ../src/vip.v ../src/VIP_Bit_Dilation_Detector.v ../src/VIP_Bit_Erosion_Detector.v ../src/VIP_Draw_Box.v ../src/VIP_Gray_Median_Filter.v ../src/VIP_horizon_projection.v ../src/VIP_horizon_projection_char.v ../src/VIP_Matrix_Generate_3X3_1Bit.v ../src/VIP_Matrix_Generate_3X3_8Bit.v ../src/VIP_Plate_Locate.v ../src/VIP_RGB888_YCbCr444.v ../src/VIP_Sobel_Edge_Detector.v ../src/VIP_text_location.v ../src/VIP_vertical_projection.v ../src/conv_template_match.sv ../src/plate_feature_recognize.sv ../src/plate_recognition.sv ../src/VIP_Char_Divide.sv ../src/VIP_Char_Recognize.sv ../src/VIP_vertical_projection_char.sv ../src/VIP_Video_add_GUI.sv ../src/VIP_Video_add_rectangular.sv ../src/remove/altera_mf.v ../src/remove/blk_mem_gen_v8_4.v
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 18:05:38 on Dec 27,2026
+# vlog -reportprogress 300 -sv -work work ../src/binarization.v ../src/binarization_char.v ../src/CMOS_Capture_RGB565.v ../src/lcd_display.v ../src/Line_Shift_RAM_1Bit.v ../src/Line_Shift_RAM_8Bit.v ../src/Median_Filter_3X3.v ../src/plate_boarder_adjust.v ../src/ram.v ../src/Sort3.v ../src/SQRT.v ../src/video_driver.v ../src/Video_Image_Processor.v ../src/Video_Image_Simulate_CMOS.v ../src/vip.v ../src/VIP_Bit_Dilation_Detector.v ../src/VIP_Bit_Erosion_Detector.v ../src/VIP_Draw_Box.v ../src/VIP_Gray_Median_Filter.v ../src/VIP_horizon_projection.v ../src/VIP_horizon_projection_char.v ../src/VIP_Matrix_Generate_3X3_1Bit.v ../src/VIP_Matrix_Generate_3X3_8Bit.v ../src/VIP_Plate_Locate.v ../src/VIP_RGB888_YCbCr444.v ../src/VIP_Sobel_Edge_Detector.v ../src/VIP_text_location.v ../src/VIP_vertical_projection.v ../src/conv_template_match.sv ../src/plate_feature_recognize.sv ../src/plate_recognition.sv ../src/VIP_Char_Divide.sv ../src/VIP_Char_Recognize.sv ../src/VIP_vertical_projection_char.sv ../src/VIP_Video_add_GUI.sv ../src/VIP_Video_add_rectangular.sv ../src/remove/altera_mf.v ../src/remove/blk_mem_gen_v8_4.v 
+# -- Compiling module binarization
+# -- Compiling module binarization_char
+# -- Compiling module CMOS_Capture_RGB565
+# -- Compiling module lcd_display
+# -- Compiling module Line_Shift_RAM_1Bit
+# -- Compiling module Line_Shift_RAM_8Bit
+# -- Compiling module Median_Filter_3X3
+# -- Compiling module plate_boarder_adjust
+# -- Compiling module ram
+# -- Compiling module Sort3
+# -- Compiling module SQRT
+# -- Compiling module video_driver
+# -- Compiling module Video_Image_Processor
+# -- Compiling module Video_Image_Simulate_CMOS
+# -- Compiling module vip
+# -- Compiling module VIP_Bit_Dilation_Detector
+# -- Compiling module VIP_Bit_Erosion_Detector
+# -- Compiling module VIP_Draw_Box
+# -- Compiling module VIP_Gray_Median_Filter
+# -- Compiling module VIP_horizon_projection
+# -- Compiling module VIP_horizon_projection_char
+# -- Compiling module VIP_Matrix_Generate_3X3_1Bit
+# -- Compiling module VIP_Matrix_Generate_3X3_8Bit
+# -- Compiling module VIP_Plate_Locate
+# -- Compiling module VIP_RGB888_YCbCr444
+# -- Compiling module VIP_Sobel_Edge_Detector
+# -- Compiling module VIP_text_location
+# -- Compiling module VIP_vertical_projection
+# -- Compiling module conv_template_match
+# -- Compiling module plate_feature_recognize
+# -- Compiling module plate_recognition
+# -- Compiling module VIP_Char_Divide
+# -- Compiling module VIP_Char_Recognize
+# -- Compiling module VIP_vertical_projection_char
+# -- Compiling module VIP_Video_add_GUI
+# -- Compiling module VIP_Video_add_rectangular
+# -- Compiling module lcell
+# -- Compiling module ALTERA_MF_MEMORY_INITIALIZATION
+# -- Compiling module ALTERA_MF_HINT_EVALUATION
+# -- Compiling module ALTERA_DEVICE_FAMILIES
+# -- Compiling module dffp
+# -- Compiling module pll_iobuf
+# -- Compiling module stx_m_cntr
+# -- Compiling module stx_n_cntr
+# -- Compiling module stx_scale_cntr
+# -- Compiling module MF_pll_reg
+# -- Compiling module MF_stratix_pll
+# -- Compiling module arm_m_cntr
+# -- Compiling module arm_n_cntr
+# -- Compiling module arm_scale_cntr
+# -- Compiling module MF_stratixii_pll
+# -- Compiling module ttn_m_cntr
+# -- Compiling module ttn_n_cntr
+# -- Compiling module ttn_scale_cntr
+# -- Compiling module MF_stratixiii_pll
+# -- Compiling module cda_m_cntr
+# -- Compiling module cda_n_cntr
+# -- Compiling module cda_scale_cntr
+# -- Compiling module MF_cycloneiii_pll
+# -- Compiling module MF_cycloneiiigl_m_cntr
+# -- Compiling module MF_cycloneiiigl_n_cntr
+# -- Compiling module MF_cycloneiiigl_scale_cntr
+# -- Compiling module cycloneiiigl_post_divider
+# -- Compiling module MF_cycloneiiigl_pll
+# -- Compiling module altpll
+# -- Compiling module altlvds_rx
+# -- Compiling module stratix_lvds_rx
+# -- Compiling module stratixgx_dpa_lvds_rx
+# -- Compiling module stratixii_lvds_rx
+# -- Compiling module flexible_lvds_rx
+# -- Compiling module stratixiii_lvds_rx
+# -- Compiling module stratixiii_lvds_rx_channel
+# -- Compiling module stratixiii_lvds_rx_dpa
+# -- Compiling module altlvds_tx
+# -- Compiling module stratixv_local_clk_divider
+# -- Compiling module stratix_tx_outclk
+# -- Compiling module stratixii_tx_outclk
+# -- Compiling module flexible_lvds_tx
+# -- Compiling module dcfifo_dffpipe
+# -- Compiling module dcfifo_fefifo
+# -- Compiling module dcfifo_async
+# -- Compiling module dcfifo_sync
+# -- Compiling module dcfifo_low_latency
+# -- Compiling module dcfifo_mixed_widths
+# -- Compiling module dcfifo
+# -- Compiling module altaccumulate
+# -- Compiling module altmult_accum
+# -- Compiling module altmult_add
+# -- Compiling module altfp_mult
+# -- Compiling module altsqrt
+# -- Compiling module altclklock
+# -- Compiling module altddio_in
+# -- Compiling module altddio_out
+# -- Compiling module altddio_bidir
+# -- Compiling module altdpram
+# -- Compiling module altsyncram
+# -- Compiling module alt3pram
+# -- Compiling module parallel_add
+# -- Compiling module scfifo
+# -- Compiling module altshift_taps
+# -- Compiling module a_graycounter
+# -- Compiling module altsquare
+# -- Compiling module altera_std_synchronizer
+# -- Compiling module altera_std_synchronizer_bundle
+# -- Compiling module alt_cal
+# -- Compiling module alt_cal_mm
+# -- Compiling module alt_cal_c3gxb
+# -- Compiling module alt_cal_sv
+# -- Compiling module alt_cal_av
+# -- Compiling module alt_aeq_s4
+# -- Compiling module alt_eyemon
+# -- Compiling module alt_dfe
+# -- Compiling module signal_gen
+# -- Compiling module jtag_tap_controller
+# -- Compiling module dummy_hub
+# -- Compiling module sld_virtual_jtag
+# -- Compiling module sld_signaltap
+# -- Compiling module altstratixii_oct
+# -- Compiling module altparallel_flash_loader
+# -- Compiling module altserial_flash_loader
+# -- Compiling module sld_virtual_jtag_basic
+# -- Compiling module altsource_probe
+# -- Compiling module STATE_LOGIC_v8_4
+# -- Compiling module beh_vlog_muxf7_v8_4
+# -- Compiling module beh_vlog_ff_clr_v8_4
+# -- Compiling module beh_vlog_ff_pre_v8_4
+# -- Compiling module beh_vlog_ff_ce_clr_v8_4
+# -- Compiling module write_netlist_v8_4
+# -- Compiling module read_netlist_v8_4
+# -- Compiling module blk_mem_axi_write_wrapper_beh_v8_4
+# -- Compiling module blk_mem_axi_read_wrapper_beh_v8_4
+# -- Compiling module blk_mem_axi_regs_fwd_v8_4
+# -- Compiling module blk_mem_gen_v8_4_2_output_stage
+# -- Compiling module blk_mem_gen_v8_4_2_softecc_output_reg_stage
+# -- Compiling module blk_mem_gen_v8_4_2_mem_module
+# -- Compiling module blk_mem_gen_v8_4_2
+# 
+# Top level modules:
+# 	CMOS_Capture_RGB565
+# 	lcd_display
+# 	video_driver
+# 	Video_Image_Processor
+# 	Video_Image_Simulate_CMOS
+# 	vip
+# 	VIP_Draw_Box
+# 	VIP_Gray_Median_Filter
+# 	VIP_text_location
+# 	plate_recognition
+# 	lcell
+# 	altpll
+# 	altlvds_rx
+# 	altlvds_tx
+# 	dcfifo
+# 	altaccumulate
+# 	altmult_accum
+# 	altmult_add
+# 	altfp_mult
+# 	altsqrt
+# 	altclklock
+# 	altddio_bidir
+# 	altdpram
+# 	alt3pram
+# 	parallel_add
+# 	scfifo
+# 	altshift_taps
+# 	a_graycounter
+# 	altsquare
+# 	altera_std_synchronizer_bundle
+# 	alt_cal
+# 	alt_cal_mm
+# 	alt_cal_c3gxb
+# 	alt_cal_sv
+# 	alt_cal_av
+# 	alt_aeq_s4
+# 	alt_eyemon
+# 	alt_dfe
+# 	sld_virtual_jtag
+# 	sld_signaltap
+# 	altstratixii_oct
+# 	altparallel_flash_loader
+# 	altserial_flash_loader
+# 	sld_virtual_jtag_basic
+# 	altsource_probe
+# 	blk_mem_gen_v8_4_2
+# End time: 18:05:40 on Dec 27,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 18:05:41 on Dec 27,2026
+# vlog -reportprogress 300 -work work bmp_sim_VIP_rbg2YCbcr_projection_tb.v 
+# -- Compiling module bmp_sim_VIP_rbg2YCbcr_projection_tb
+# 
+# Top level modules:
+# 	bmp_sim_VIP_rbg2YCbcr_projection_tb
+# End time: 18:05:41 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc=r" work.glbl work.bmp_sim_VIP_rbg2YCbcr_projection_tb 
+# Start time: 18:05:41 on Dec 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.glbl(fast)
+# Loading work.bmp_sim_VIP_rbg2YCbcr_projection_tb(fast)
+# Loading sv_std.std
+# Loading work.plate_recognition(fast)
+# file20f303f0
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: sin  Hostname: DESKTOP-J0I4HRT  ProcessID: 4864
+#           Attempting to use alternate WLF file "./wlft55qh9c".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft55qh9c
+# 0
+# GUI char_index = x x x x x x x x
+# GUI char_index = x x x x x x x x
+# time=12818080000  char_index = 12 8 x 8 8 8 8 8
+# char_index = 12, 8, x, 8, 8, 8, 8, 8
+# GUI char_index = 12 8 x 8 8 8 8 8
+# GUI char_index = 12 8 x 8 8 8 8 8
+# time=25446480000  char_index = 12 8 x 8 8 8 8 8
+# char_index = 12, 8, x, 8, 8, 8, 8, 8
+# GUI char_index = 12 8 x 8 8 8 8 8
+# GUI char_index = 12 8 x 8 8 8 8 8
+# time=38074880000  char_index = 11 0 x 29 26 30 4 6
+# char_index = 11, 0, x, 29, 26, 30, 4, 6
+# GUI char_index = 11 0 x 29 26 30 4 6
+# GUI char_index = 11 0 x 29 26 30 4 6
+# Saved out_pic_gui.bmp at time 50487420000
+# time=50703280000  char_index = 11 0 x 29 26 30 4 6
+# char_index = 11, 0, x, 29, 26, 30, 4, 6
+# ========== char_index_result.txt ==========
+# time=12818080000  char_index = 12 8 x 8 8 8 8 8
+# time=25446480000  char_index = 12 8 x 8 8 8 8 8
+# time=38074880000  char_index = 11 0 x 29 26 30 4 6
+# time=50703280000  char_index = 11 0 x 29 26 30 4 6
+# 
+# ===========================================

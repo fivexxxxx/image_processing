@@ -1,0 +1,4 @@
+time=12818080000  char_index = 12 8 x 8 8 8 8 8
+time=25446480000  char_index = 12 8 x 8 8 8 8 8
+time=38074880000  char_index = 11 0 x 29 26 30 4 6
+time=50703280000  char_index = 11 0 x 29 26 30 4 6
