@@ -20,7 +20,7 @@ FPGA 图像处理-- 车牌定位，包括二值化，腐蚀，膨胀，sobel边�
 
 仿真打印:
 
-'''text
+```text
 # GUI char_index = x x x x x x x x
 # GUI char_index = x x x x x x x x
 # time=12818080000  char_index = 12 8 x 8 8 8 8 8
@@ -45,7 +45,7 @@ FPGA 图像处理-- 车牌定位，包括二值化，腐蚀，膨胀，sobel边�
 # time=50703280000  char_index = 11 0 x 29 26 30 4 6
 # 
 # ==================================
-'''
+```
 
 ## template   ##
 
