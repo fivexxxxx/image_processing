@@ -22,7 +22,7 @@ FPGA 图像处理-- 车牌定位，包括二值化，腐蚀，膨胀，sobel边�
 ## Demo 2   license_plate_recognition ##
 
 车牌识别效果:
-![] (https://github.com/fivexxxxx/image_processing/blob/master/license_plate_recognition/sim/out_pic_gui.bmp)
+![](https://github.com/fivexxxxx/image_processing/blob/master/license_plate_recognition/sim/out_pic_gui.bmp)
 
 ## Demo 1 rgb888_2_YCbCr444   ##
 
